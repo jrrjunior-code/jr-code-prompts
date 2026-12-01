@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="47 29 268 211"><defs><linearGradient id="gradR" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D2FF" />
+      <stop offset="50%" stop-color="#3A7BD5" />
+      <stop offset="100%" stop-color="#8A2BE2" />
+    </linearGradient>
+
+    
+    <linearGradient id="gradBraces" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A5F" />
+      <stop offset="100%" stop-color="#0F2027" />
+    </linearGradient>
+
+    
+    </defs><g id="Icone" transform="translate(60, 35)">
+    
+    <path d="M 45 10 C 25 10, 22 25, 22 45 L 22 75 C 22 90, 12 98, 2 100 C 12 102, 22 110, 22 125 L 22 155 C 22 175, 25 190, 45 190" fill="none" stroke="url(#gradBraces)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+
+    
+    <polyline points="48,90 36,100 48,110" fill="none" stroke="#0F2027" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="62,90 74,100 62,110" fill="none" stroke="#0F2027" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+
+    
+    <path d="M 65 40 L 105 40 L 105 125 C 105 155, 85 168, 60 165 C 45 163, 35 153, 32 140 L 52 132 C 54 140, 59 144, 67 144 C 78 144, 83 137, 83 123 L 83 60 L 65 60 Z" fill="#0F3D68" />
+
+    
+    <path d="M 98 40 L 145 40 C 172 40, 188 55, 188 78 C 188 96, 177 109, 160 114 L 190 165 L 163 165 L 137 118 L 120 118 L 120 165 L 98 165 Z M 120 60 L 120 98 L 143 98 C 157 98, 165 90, 165 79 C 165 67, 157 60, 143 60 Z" fill="url(#gradR)" />
+
+    
+    <path d="M 195 10 C 215 10, 218 25, 218 45 L 218 75 C 218 90, 228 98, 238 100 C 228 102, 218 110, 218 125 L 218 155 C 218 175, 215 190, 195 190" fill="none" stroke="url(#gradBraces)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  
+  </svg>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Biblioteca de prompts de imagem da JR Code. Encontre referências, explore coleções e copie o texto original.">
+<meta name="theme-color" content="#10244b">
+<link rel="icon" type="image/svg+xml" href="icone-jr-code.svg">
+<title>JR Code — Biblioteca de prompts</title>
+<link rel="stylesheet" href="jr-code.css">
+<script defer src="catalogo.js?v=jr-code"></script>
+<script defer src="imagens.js?v=youmind"></script>
+<script defer src="portugues.js?v=modelos"></script>
+<script defer src="app.js?v=jr-code"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="top wrap">
+    <a class="brand" href="index.html?v=jr-code" aria-label="JR Code, início da biblioteca"><img src="logo-jr-code.svg" alt="JR Code" width="245" height="86"></a>
+    <nav class="header-nav" aria-label="Navegação principal"><a href="#catalogo">Catálogo</a><a href="#fontes">Fontes</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<section class="hero">
+<div class="hero-content"><h1>Biblioteca de <em>prompts</em></h1><p id="summary"></p><div class="collections" aria-label="Coleções"><a class="collection-link" href="?v=jr-code&amp;fonte=aivideoweb">Explorar coleção AI VideoWeb</a><a class="collection-link" id="youmind-collection" href="?v=jr-code&amp;colecao=youmind">Ver destaques do YouMind</a><a class="collection-link" href="?v=jr-code&amp;fonte=editorial">Modelos de lançamento</a></div></div>
+<img class="hero-emblem" src="icone-jr-code.svg" alt="" aria-hidden="true">
+</section>
+<div class="filters" id="catalogo">
+<label class="field">Buscar prompts<input id="search" type="search" placeholder="Título, tema, autor ou modelo"></label>
+<label class="field">Categoria<select id="category"><option value="">Todas as categorias</option></select></label>
+<label class="field">Modelo<select id="model"><option value="">Todos os modelos</option></select></label>
+<label class="field">Fonte<select id="source"><option value="">Todas as fontes</option></select></label>
+<label class="field">Imagem de referência<select id="reference">
+<option value="">Qualquer opção</option><option value="required">Obrigatória</option>
+<option value="optional">Não exigida</option><option value="unknown">Sem informação</option>
+</select></label>
+</div>
+<div id="chips" class="chips" aria-label="Categorias frequentes"></div>
+<div class="result-bar"><p id="result" role="status">Carregando catálogo…</p>
+<button id="reset" class="reset" type="button" hidden>Limpar filtros</button></div>
+<div class="grid" id="grid"></div>
+<nav class="page" id="pagination" aria-label="Paginação"><button id="prev" type="button">Anterior</button><span id="page"></span><button id="next" type="button">Próxima</button></nav>
+<footer class="credits" id="fontes"><p><strong>JR Code</strong> · Soluções em tecnologia</p><p>Fontes do catálogo · <a href="https://www.bananaprompts.xyz/explore?v=10.20788" target="_blank" rel="noopener noreferrer">Banana Prompts</a> · <a href="licenca-aivideoweb.txt">Licença do AI VideoWeb</a> · Destaques do <a href="https://youmind.com/nano-banana-pro-prompts/explore?sortBy=views&amp;sortOrder=desc">YouMind</a> · <a href="https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/LICENSE">CC BY 4.0</a></p></footer>
+</main>
+<dialog class="image-dialog" id="image-dialog" aria-labelledby="image-title">
+  <div class="image-dialog-header">
+    <h2 id="image-title"></h2>
+    <form method="dialog"><button class="chip" type="submit" autofocus>Fechar</button></form>
+  </div>
+  <div class="image-dialog-body">
+    <img id="full-image" alt="" referrerpolicy="no-referrer">
+    <p id="image-status" role="status"></p>
+  </div>
+</dialog>
+<div id="toast" class="toast" role="status"></div>
+</body>
+</html>
